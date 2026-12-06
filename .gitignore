@@ -1,0 +1,70 @@
+# Terraform のローカル成果物（.terraform.lock.hcl は追跡対象）
+.terraform/
+*.tfstate
+*.tfstate.*
+tfplan
+tfplan.*
+*.tfplan
+*.tfplan.*
+*.tfvars
+*.tfvars.json
+!*.example.tfvars
+!*.example.tfvars.json
+.terraformrc
+terraform.rc
+
+# 認証情報・ローカル設定
+.env
+.env.*
+!.env.example
+.aws/
+auth.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# 依存関係・ビルド・テストの生成物
+node_modules/
+.next/
+/applications/nextjs/out/
+*.tsbuildinfo
+vendor/
+.phpunit.cache/
+.phpunit.result.cache
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+coverage/
+
+# 通信キャプチャ・未加工の観測ログ
+*.pcap
+*.pcap.*
+*.pcapng
+*.pcapng.*
+*.har
+*.log
+*.log.*
+captures/
+raw-logs/
+exports/
+
+# 生成済みデータ・DBダンプ（SQLスキーマやマイグレーションは追跡対象）
+/data/generated/
+/data/output/
+/data/dumps/
+*.dump
+*.dump.*
+*.sql.gz
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# エディター・OS
+.DS_Store
+Thumbs.db
+.idea/
