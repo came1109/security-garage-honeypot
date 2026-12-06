@@ -5,7 +5,7 @@ flowchart TD
   Internet[Internet] --> DNS[自社サブドメイン / 比較用独立ドメイン]
   DNS --> HWAF[WAF / Public ALB]
   Users[許可されたCTF参加者] --> CWAF[参加者限定の入口 / WAF・ALB]
-  subgraph Lab[セキュリティ研究専用AWSアカウント]
+  subgraph Garage[セキュリティ研究専用AWSアカウント]
     subgraph H[Honeypot VPC]
       HWAF --> N[Next.js / Fargate]
       HWAF --> P[PHP / Fargate]

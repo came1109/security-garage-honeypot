@@ -1,4 +1,4 @@
-# Security Lab
+# Security Garage
 
 自社ドメインへの偵察・攻撃の観測、検知ルールの改善、社内CTFを目的とするセキュリティ研究基盤。
 
@@ -26,7 +26,7 @@
 ## ディレクトリ
 
 ```text
-security-lab/
+security-garage-honeypot/
 ├── README.md
 ├── AGENTS.md
 ├── CLAUDE.md
